@@ -272,6 +272,12 @@
     letter-spacing: 0.04em;
 }
 
+.museum-chip.museum-chip-new {
+    color: #1a0d04;
+    background: linear-gradient(145deg, #ffc48a, #ff6a00);
+    border-color: transparent;
+}
+
 .museum-card {
     position: relative;
     overflow: hidden;

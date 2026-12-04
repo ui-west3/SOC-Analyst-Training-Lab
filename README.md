@@ -27,7 +27,7 @@ Full video index: [`docs/VIDEOS.md`](./docs/VIDEOS.md) · Plan: [`ROADMAP.md`](.
 ## Now
 
 - **Blue Lab 01** — Wireshark on the SQLi loopback scene  
-- **Centri** — BTJA in progress (OSINT intro already in the museum)  
+- **Centri** — BTJA in progress. Museum holds OSINT, Network Analysis, Dark Web Operations, Digital Forensics, and Vulnerability Management.  
 - **Red** — John Lab 01 when recording energy is back  
 
 Rule: one tool per series. Blue does not remake Hydra/Nmap videos.

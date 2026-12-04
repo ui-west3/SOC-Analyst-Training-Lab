@@ -19,13 +19,25 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header class="hero">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <nav class="site-nav" id="site-nav" aria-label="Page">
+        <a class="site-nav-brand" href="#top">MiroslavSec</a>
+        <div class="site-nav-links">
+            <a href="#about">About</a>
+            <a href="#proof">Now</a>
+            <a href="#tracks">Tracks</a>
+            <a href="#certifications">Shelf</a>
+            <a href="#labs">Labs</a>
+            <a href="#videos">Videos</a>
+            <a href="#connect">Connect</a>
+        </div>
+    </nav>
+    <header class="hero" id="top">
         <div class="hero-bg" style="background-image: url('assets/banner.png');"></div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h1 class="hero-title">MiroslavSec</h1>
-            <p class="hero-tagline">SOC Analyst | Linux Hardening | Red Team | Blue Team | Purple</p>
-            <a href="https://tryhackme.com/p/MiroslavSEC" class="hero-thm-link" target="_blank" rel="noopener noreferrer">TryHackMe →</a>
+            <h1 class="sr-only">MiroslavSec — SOC Analyst Training Lab</h1>
+            <p class="hero-tagline">Run the lab. Keep the signal.</p>
         </div>
     </header>
 
@@ -60,13 +72,13 @@
                     </article>
                     <article class="proof-card">
                         <span class="proof-label">Current Focus</span>
-                        <strong class="proof-value">Wireshark · BTJA</strong>
-                        <span class="proof-meta">Blue Lab 01 docs ready; Centri BTJA in progress; John when recording energy returns</span>
+                        <strong class="proof-value">BTJA</strong>
+                        <span class="proof-meta">Centri path still open. Digital Forensics and Vulnerability Management landed today.</span>
                     </article>
                     <article class="proof-card">
                         <span class="proof-label">Museum</span>
-                        <strong class="proof-value">Open</strong>
-                        <span class="proof-meta">Featured paths, labs, vendors — including Centri OSINT</span>
+                        <strong class="proof-value" id="shelf-count">—</strong>
+                        <span class="proof-meta" id="shelf-meta">Earned credentials on the shelf</span>
                     </article>
                 </div>
             </div>
@@ -199,8 +211,24 @@
         <section id="labs" class="section section-alt">
             <div class="container">
                 <h2 class="section-title">SOC & Purple Labs</h2>
-                <p class="section-desc">Infrastructure hardening + Red Team tooling + Blue Team practices. Each lab maps action to mitigation.</p>
-                <div class="lab-grid">
+                <p class="section-desc">One tool per card. Filter the shelf or search the title.</p>
+                <div class="lab-toolbar">
+                    <div class="video-filters" id="lab-filters">
+                        <button class="video-filter active" type="button" data-track="all">All</button>
+                        <button class="video-filter" type="button" data-track="linux">Linux</button>
+                        <button class="video-filter" type="button" data-track="nmap">Nmap</button>
+                        <button class="video-filter" type="button" data-track="hydra">Hydra</button>
+                        <button class="video-filter" type="button" data-track="hashcat">Hashcat</button>
+                        <button class="video-filter" type="button" data-track="john">John</button>
+                        <button class="video-filter" type="button" data-track="sqli">SQLi</button>
+                    </div>
+                    <label class="lab-search">
+                        <span class="sr-only">Search labs</span>
+                        <input id="lab-search" type="search" placeholder="Search labs" autocomplete="off">
+                    </label>
+                </div>
+                <p class="lab-count" id="lab-count" aria-live="polite"></p>
+                <div class="lab-grid" id="lab-grid">
                     <article class="lab-card">
                         <span class="lab-number">01</span>
                         <h3>Firewall Setup (UFW)</h3>
@@ -441,6 +469,8 @@
             </div>
         </section>
     </main>
+
+    <button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden>↑</button>
 
     <footer class="footer">
         <div class="container">

@@ -115,6 +115,9 @@
             if (c.credential_id) {
                 chips.push('<span class="museum-chip museum-chip-id">' + escapeHtml(c.credential_id) + '</span>');
             }
+            if (c.fresh) {
+                chips.push('<span class="museum-chip museum-chip-new">New</span>');
+            }
             if (c.badge) {
                 card.classList.add('has-badge');
             }

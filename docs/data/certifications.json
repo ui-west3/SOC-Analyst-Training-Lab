@@ -13,6 +13,30 @@
     "description": "Completed the SOC Level 1 learning path: security operations, threat intelligence, SIEM, digital forensics, and incident response. Course duration: 65 hours 29 minutes."
   },
   {
+    "title": "Introduction to Digital Forensics",
+    "issuer": "Centri / Security Blue Team",
+    "date": "4 December 2026",
+    "status": "earned",
+    "collection": "vendors",
+    "fresh": true,
+    "credential_id": "122723488",
+    "image": "assets/certifications/centri-introduction-to-digital-forensics-2026-12-04.png",
+    "credential_url": "assets/certifications/centri-introduction-to-digital-forensics-2026-12-04.pdf",
+    "description": "Completed Introduction to Digital Forensics: Linux file layout, command-line navigation, zip cracking, steganography, and an investigation on a mock disk image. Entry-level completion credential."
+  },
+  {
+    "title": "Introduction to Vulnerability Management",
+    "issuer": "Centri / Security Blue Team",
+    "date": "4 December 2026",
+    "status": "earned",
+    "collection": "vendors",
+    "fresh": true,
+    "credential_id": "820700177",
+    "image": "assets/certifications/centri-introduction-to-vulnerability-management-2026-12-04.png",
+    "credential_url": "assets/certifications/centri-introduction-to-vulnerability-management-2026-12-04.pdf",
+    "description": "Completed Introduction to Vulnerability Management: how a scan becomes a finding, Nessus result review, and a report that ranks remediation by severity. Entry-level completion credential."
+  },
+  {
     "title": "Ethical Hacker",
     "issuer": "Cisco Networking Academy",
     "date": "10 September 2026",
@@ -92,6 +116,6 @@
     "date": "In progress",
     "status": "progress",
     "collection": "vendors",
-    "description": "Blue Team Junior Analyst track in progress. Centri intros already earned (OSINT, Network Analysis, Dark Web Operations); remaining BTJA modules still underway. Slot upgrades to Earned after full path completion."
+    "description": "Blue Team Junior Analyst track in progress. Centri intros already earned (OSINT, Network Analysis, Dark Web Operations, Digital Forensics, Vulnerability Management); remaining BTJA modules still underway. Slot upgrades to Earned after full path completion."
   }
 ]

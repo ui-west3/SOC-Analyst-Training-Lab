@@ -111,6 +111,11 @@
                     return !c.featured && (c.status || '') === 'earned';
                 }).slice(0, 3);
                 var shelf = highlights.concat(extras);
+                var earned = certs.filter(function (c) { return (c.status || '') === 'earned'; }).length;
+                var shelfCount = document.getElementById('shelf-count');
+                var shelfMeta = document.getElementById('shelf-meta');
+                if (shelfCount) shelfCount.textContent = String(earned);
+                if (shelfMeta) shelfMeta.textContent = 'Earned · ' + certs.length + ' cards on the shelf';
 
                 shelf.forEach(function (c) {
                     var card = document.createElement('article');
@@ -128,6 +133,9 @@
                     }
                     if (c.credential_id) {
                         meta.push('<span class="cert-chip cert-chip-id">' + escapeHtml(c.credential_id) + '</span>');
+                    }
+                    if (c.fresh) {
+                        meta.push('<span class="cert-chip cert-chip-new">New</span>');
                     }
                     var mediaHtml = '';
                     if (featured && c.image) {
@@ -196,6 +204,91 @@
                 el.style.setProperty('--my', y + 'px');
                 rafId = null;
             });
+        });
+    }
+
+    var labGrid = document.getElementById('lab-grid');
+    var labFilters = document.getElementById('lab-filters');
+    var labSearch = document.getElementById('lab-search');
+    var labCount = document.getElementById('lab-count');
+    if (labGrid) {
+        var labTrack = 'all';
+        labGrid.querySelectorAll('.lab-card').forEach(function (card) {
+            var label = ((card.querySelector('.lab-number') || {}).textContent || '').toLowerCase();
+            var track = 'linux';
+            if (label.indexOf('nmap') !== -1) track = 'nmap';
+            else if (label.indexOf('hydra') !== -1) track = 'hydra';
+            else if (label.indexOf('hashcat') !== -1) track = 'hashcat';
+            else if (label.indexOf('john') !== -1) track = 'john';
+            else if (label.indexOf('sqli') !== -1) track = 'sqli';
+            card.dataset.track = track;
+        });
+
+        function applyLabs() {
+            var q = (labSearch && labSearch.value || '').trim().toLowerCase();
+            var shown = 0;
+            labGrid.querySelectorAll('.lab-card').forEach(function (card) {
+                var text = card.textContent.toLowerCase();
+                var trackOk = labTrack === 'all' || card.dataset.track === labTrack;
+                var queryOk = !q || text.indexOf(q) !== -1;
+                var visible = trackOk && queryOk;
+                card.hidden = !visible;
+                if (visible) shown += 1;
+            });
+            if (labCount) {
+                labCount.textContent = shown + (shown === 1 ? ' lab' : ' labs');
+            }
+        }
+
+        if (labFilters) {
+            labFilters.querySelectorAll('.video-filter').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    labFilters.querySelectorAll('.video-filter').forEach(function (b) {
+                        b.classList.remove('active');
+                    });
+                    btn.classList.add('active');
+                    labTrack = btn.dataset.track || 'all';
+                    applyLabs();
+                });
+            });
+        }
+        if (labSearch) labSearch.addEventListener('input', applyLabs);
+        applyLabs();
+    }
+
+    var progress = document.getElementById('scroll-progress');
+    var toTop = document.getElementById('to-top');
+    var nav = document.getElementById('site-nav');
+    var navLinks = nav ? nav.querySelectorAll('.site-nav-links a') : [];
+    var sections = [];
+    navLinks.forEach(function (link) {
+        var id = (link.getAttribute('href') || '').slice(1);
+        var section = id && document.getElementById(id);
+        if (section) sections.push(section);
+    });
+
+    function onScroll() {
+        var scrolled = window.scrollY || document.documentElement.scrollTop;
+        var height = document.documentElement.scrollHeight - window.innerHeight;
+        if (progress) {
+            progress.style.transform = 'scaleX(' + (height > 0 ? scrolled / height : 0) + ')';
+        }
+        if (toTop) toTop.hidden = scrolled < 480;
+        if (nav) nav.classList.toggle('is-scrolled', scrolled > 24);
+        var current = null;
+        sections.forEach(function (section) {
+            if (section.getBoundingClientRect().top < 120) current = section;
+        });
+        navLinks.forEach(function (link) {
+            link.classList.toggle('is-active', current && link.getAttribute('href') === '#' + current.id);
+        });
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    if (toTop) {
+        toTop.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     }
 
