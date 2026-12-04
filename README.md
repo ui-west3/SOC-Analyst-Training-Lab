@@ -4,7 +4,7 @@
 
 Independent work. Not affiliated with any school or employer.
 
-[Website](https://ui-west3.github.io/SOC-Analyst-Training-Lab/) · [Certification Museum](https://ui-west3.github.io/SOC-Analyst-Training-Lab/certifications.html) · [YouTube](https://www.youtube.com/@MiroslavSec1) · [TryHackMe](https://tryhackme.com/p/MiroslavSEC) · [LinkedIn](https://www.linkedin.com/in/miroslav-u-7152233b5/)
+[Website](https://ui-west3.github.io/SOC-Analyst-Training-Lab/) · [Certification Museum](https://ui-west3.github.io/SOC-Analyst-Training-Lab/certifications.html) · [Credly](https://www.credly.com/users/miroslavsec) · [YouTube](https://www.youtube.com/@MiroslavSec1) · [TryHackMe](https://tryhackme.com/p/MiroslavSEC) · [LinkedIn](https://www.linkedin.com/in/miroslav-u-7152233b5/)
 
 ---
 
