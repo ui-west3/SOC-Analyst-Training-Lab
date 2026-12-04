@@ -400,14 +400,14 @@ body {
 }
 
 .cert-media-compact {
-    max-height: 160px;
+    background: #eef3f8;
 }
 
 .cert-media-compact img {
-    max-height: 160px;
     width: 100%;
-    object-fit: cover;
-    object-position: top center;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
 }
 
 .cert-card.in-progress {
@@ -456,6 +456,13 @@ body {
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: #7dffbe;
+}
+
+.cert-card:not(.featured) .cert-desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
 }
 
 .cert-card.featured .cert-title {

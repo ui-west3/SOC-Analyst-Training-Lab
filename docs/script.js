@@ -108,8 +108,8 @@
                     return !!c.featured || (c.status || '') === 'progress';
                 });
                 var extras = certs.filter(function (c) {
-                    return !c.featured && (c.status || '') === 'earned';
-                }).slice(0, 3);
+                    return !!c.fresh && !c.featured && (c.status || '') === 'earned';
+                });
                 var shelf = highlights.concat(extras);
                 var earned = certs.filter(function (c) { return (c.status || '') === 'earned'; }).length;
                 var shelfCount = document.getElementById('shelf-count');
@@ -121,10 +121,10 @@
                     var card = document.createElement('article');
                     var status = (c.status || 'planned').toLowerCase();
                     var featured = !!c.featured;
-                    var hasBadge = !!(c.badge);
+                    var showBadge = !!(c.badge) && !(c.image && status === 'earned');
                     card.className = featured
                         ? 'cert-card featured'
-                        : (hasBadge ? 'cert-card has-badge' : 'cert-card');
+                        : (showBadge ? 'cert-card has-badge' : 'cert-card');
                     if (status === 'progress') card.classList.add('in-progress');
                     card.setAttribute('tabindex', '0');
                     var meta = [];
@@ -142,7 +142,7 @@
                         mediaHtml = '<div class="cert-media"><img src="' + escapeHtml(c.image) + '" alt="' + escapeHtml((c.title || 'Certificate') + ' preview') + '" loading="lazy"></div>';
                     } else if (c.image && status === 'earned') {
                         mediaHtml = '<div class="cert-media cert-media-compact"><img src="' + escapeHtml(c.image) + '" alt="' + escapeHtml((c.title || 'Certificate') + ' preview') + '" loading="lazy"></div>';
-                    } else if (hasBadge) {
+                    } else if (showBadge) {
                         mediaHtml = '<div class="cert-badge-wrap"><img class="cert-badge" src="' + escapeHtml(c.badge) + '" alt="' + escapeHtml((c.title || 'Badge') + ' badge') + '" loading="lazy"></div>';
                     }
                     var linkHtml = c.credential_url

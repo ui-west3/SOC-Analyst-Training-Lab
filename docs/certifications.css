@@ -349,15 +349,13 @@
 .museum-image {
     display: block;
     width: 100%;
+    height: auto;
     object-fit: contain;
-    background: #0b1220;
-    height: 200px;
-    object-fit: contain;
-    background: rgba(0, 0, 0, 0.32);
+    background: #eef3f8;
 }
 
 .museum-image-wrap.with-badge .museum-image {
-    height: 220px;
+    height: auto;
     background:
         radial-gradient(circle at 80% 85%, rgba(0, 145, 234, 0.18), transparent 40%),
         rgba(4, 12, 28, 0.9);
