@@ -24,7 +24,7 @@ Hydra 00 already shows live logs + lockout. That stay on the Red/Purple Hydra pl
 | 03  | [Same pcap, IDS alert](./03-ids-suricata/) | Suricata | Planned — after Lab 01 has a pcap |
 
 
-Splunk is the query language practiced on TryHackMe. This repo’s SIEM lab is **Wazuh at home**, not Splunk Enterprise.
+Splunk study sheet (repo only, no video): [splunk-00-http-login](./companions/splunk-00-http-login/). The home SIEM lab is still **Wazuh**, when that folder is built.
 
 ## 📎 Repo companions (no Blue video)
 
@@ -34,6 +34,7 @@ Ticket-style write-ups that reuse an existing Red lab. They stay in git so a rec
 | Companion | Pairs with | Status |
 | --------- | ---------- | ------ |
 | [Hydra 00 HTTP triage](./companions/hydra-00-http-triage/) | [Hydra Lab 00](../offensive-red/hydra/00-speed-vs-detection/) | In repo — ticket + script |
+| [Splunk 00 HTTP login](./companions/splunk-00-http-login/) | Same HTTP ticket, as SPL | In repo — log + four searches |
 
 
 ## 📌 Build standard

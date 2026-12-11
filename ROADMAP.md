@@ -9,6 +9,7 @@ Keep this short. Details live in lab folders and [`docs/VIDEOS.md`](./docs/VIDEO
 - Certification Museum (collections + status)  
 - Centri — Introduction to OSINT  
 - Centri — Blue Team Junior Analyst (11 December 2026)  
+- Splunk 00 — one HTTP login search, repo only  
 
 ## Near term
 
