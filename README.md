@@ -27,7 +27,7 @@ Full video index: [`docs/VIDEOS.md`](./docs/VIDEOS.md) · Plan: [`ROADMAP.md`](.
 ## Now
 
 - **Blue Lab 01** — Wireshark on the SQLi loopback scene  
-- **Centri** — BTJA in progress. Museum holds OSINT, Network Analysis, Dark Web Operations, Digital Forensics, Vulnerability Management, and Threat Hunting.  
+- **Centri** — Blue Team Junior Analyst earned 11 December 2026. The six intro courses stay on the museum shelf.  
 - **Red** — John Lab 01 when recording energy is back  
 
 Rule: one tool per series. Blue does not remake Hydra/Nmap videos.

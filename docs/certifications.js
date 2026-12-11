@@ -155,7 +155,7 @@
                     '<span class="museum-issuer">' + escapeHtml(c.issuer || 'Issuer') + '</span>' +
                     '<span class="museum-status ' + escapeHtml(status) + '">' + escapeHtml(statusText) + '</span>' +
                 '</div>' +
-                (featured ? '<p class="museum-kicker">Flagship SOC path</p>' : '') +
+                (featured ? '<p class="museum-kicker">' + escapeHtml(c.kicker || 'Flagship SOC path') + '</p>' : '') +
                 '<h3 class="museum-title">' + escapeHtml(c.title || 'Untitled') + '</h3>' +
                 '<p class="museum-date">' + escapeHtml(c.date || 'TBD') + '</p>' +
                 (chips.length ? '<div class="museum-chips">' + chips.join('') + '</div>' : '') +

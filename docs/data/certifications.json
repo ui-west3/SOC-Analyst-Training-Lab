@@ -123,9 +123,15 @@
   {
     "title": "BTJA — Blue Team Junior Analyst",
     "issuer": "Centri / Security Blue Team",
-    "date": "In progress",
-    "status": "progress",
+    "date": "11 December 2026",
+    "status": "earned",
     "collection": "vendors",
-    "description": "Blue Team Junior Analyst path is still open. Earned intro courses stay on their own cards. This one becomes Earned when the full path is finished."
+    "featured": true,
+    "fresh": true,
+    "kicker": "Path complete",
+    "credential_id": "101606819",
+    "image": "assets/certifications/centri-btja-2026-12-11.png",
+    "credential_url": "assets/certifications/centri-btja-2026-12-11.pdf",
+    "description": "Finished the Blue Team Junior Analyst pathway. The six intro courses stay on their own cards: OSINT, Network Analysis, Dark Web Operations, Digital Forensics, Vulnerability Management, and Threat Hunting. This is the path certificate."
   }
 ]

@@ -155,7 +155,7 @@
                         '<span class="cert-issuer">' + escapeHtml(c.issuer || 'Certification') + '</span>' +
                         '<span class="cert-status ' + escapeHtml(status) + '">' + (featured ? 'Featured' : escapeHtml(statusLabel(status))) + '</span>' +
                         '</div>' +
-                        (featured ? '<p class="cert-kicker">Flagship path</p>' : '') +
+                        (featured ? '<p class="cert-kicker">' + escapeHtml(c.kicker || 'Flagship path') + '</p>' : '') +
                         '<h3 class="cert-title">' + escapeHtml(c.title || 'Untitled') + '</h3>' +
                         '<p class="cert-date">' + escapeHtml(c.date || 'TBD') + '</p>' +
                         (meta.length ? '<div class="cert-meta">' + meta.join('') + '</div>' : '') +
