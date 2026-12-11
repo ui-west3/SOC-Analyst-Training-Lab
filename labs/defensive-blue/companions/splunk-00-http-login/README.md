@@ -12,7 +12,7 @@ Failed logins land in a SIEM. Decide which source is a burst, whether lockout fi
 
 ## 2) Scope
 
-- **In scope:** `artifacts/http-login.log` in this folder. Lab addresses only.
+- **In scope:** `artifacts/http-login.sample` in this folder. Lab addresses only.
 - **Out of scope:** any index you do not own. Paste these searches only against this file or your own Splunk lab.
 
 Upload the file in Splunk (Add Data → Upload) or drop it in the lab instance you already use for TryHackMe. Field names are `src_ip`, `user`, `result`, `detail`.
