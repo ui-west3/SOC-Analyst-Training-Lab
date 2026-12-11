@@ -13,12 +13,23 @@
     "description": "Completed the SOC Level 1 learning path: security operations, threat intelligence, SIEM, digital forensics, and incident response. Course duration: 65 hours 29 minutes."
   },
   {
+    "title": "Introduction to Threat Hunting",
+    "issuer": "Centri / Security Blue Team",
+    "date": "11 December 2026",
+    "status": "earned",
+    "collection": "vendors",
+    "fresh": true,
+    "credential_id": "834380913",
+    "image": "assets/certifications/centri-introduction-to-threat-hunting-2026-12-11.png",
+    "credential_url": "assets/certifications/centri-introduction-to-threat-hunting-2026-12-11.pdf",
+    "description": "Completed Introduction to Threat Hunting: collecting and correlating indicators of compromise, then hunting malware with Redline and IOC Editor. Entry-level completion credential."
+  },
+  {
     "title": "Introduction to Digital Forensics",
     "issuer": "Centri / Security Blue Team",
     "date": "4 December 2026",
     "status": "earned",
     "collection": "vendors",
-    "fresh": true,
     "credential_id": "122723488",
     "image": "assets/certifications/centri-introduction-to-digital-forensics-2026-12-04.png",
     "credential_url": "assets/certifications/centri-introduction-to-digital-forensics-2026-12-04.pdf",
@@ -30,7 +41,6 @@
     "date": "4 December 2026",
     "status": "earned",
     "collection": "vendors",
-    "fresh": true,
     "credential_id": "820700177",
     "image": "assets/certifications/centri-introduction-to-vulnerability-management-2026-12-04.png",
     "credential_url": "assets/certifications/centri-introduction-to-vulnerability-management-2026-12-04.pdf",
