@@ -88,5 +88,10 @@
     "id": "cUcpSuf5EZo",
     "title": "SQLi Lab 00: Vulnerable vs Safe + Monitoring (Local Demo)",
     "track": "sqli"
+  },
+  {
+    "id": "fKJHDoc5K6A",
+    "title": "Base64 Lab 00: Decode a Note (Not Encryption)",
+    "track": "blue"
   }
 ]

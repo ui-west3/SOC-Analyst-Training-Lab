@@ -10,6 +10,7 @@ Keep this short. Details live in lab folders and [`docs/VIDEOS.md`](./docs/VIDEO
 - Centri — Introduction to OSINT  
 - Centri — Blue Team Junior Analyst (11 December 2026)  
 - Splunk 00 — one HTTP login search, repo only  
+- Base64 00 — decode a note, silent video ([watch](https://youtu.be/fKJHDoc5K6A))  
 
 ## Near term
 

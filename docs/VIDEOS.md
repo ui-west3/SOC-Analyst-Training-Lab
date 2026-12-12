@@ -48,6 +48,12 @@ Channel: [youtube.com/@MiroslavSec1](https://www.youtube.com/@MiroslavSec1)
 | --- | --- | --- |
 | 00 | Local demo (vulnerable vs safe) | [Watch](https://youtu.be/cUcpSuf5EZo) · [Docs](../labs/offensive-red/sql-injection/00-local-demo/) |
 
+## Base64
+
+| # | Lab | Link |
+| --- | --- | --- |
+| 00 | Decode a note (not encryption) | [Watch](https://youtu.be/fKJHDoc5K6A) · [Docs](../labs/defensive-blue/companions/blob-00-note/) |
+
 ## Queued / docs-first
 
 | Series | Status |

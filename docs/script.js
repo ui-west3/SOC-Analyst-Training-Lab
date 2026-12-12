@@ -221,6 +221,7 @@
             else if (label.indexOf('hashcat') !== -1) track = 'hashcat';
             else if (label.indexOf('john') !== -1) track = 'john';
             else if (label.indexOf('sqli') !== -1) track = 'sqli';
+            else if (label.indexOf('base64') !== -1) track = 'blue';
             card.dataset.track = track;
         });
 

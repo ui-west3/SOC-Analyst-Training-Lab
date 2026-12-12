@@ -26,6 +26,7 @@ Full video index: [`docs/VIDEOS.md`](./docs/VIDEOS.md) · Plan: [`ROADMAP.md`](.
 
 ## Now
 
+- **Base64 00** — [decode a note](https://youtu.be/fKJHDoc5K6A), folder [blob-00-note](./labs/defensive-blue/companions/blob-00-note/)  
 - **Blue Lab 01** — Wireshark on the SQLi loopback scene  
 - **Splunk** — [one HTTP login search](./labs/defensive-blue/companions/splunk-00-http-login/), repo only, while SIEM study is in progress  
 - **Centri** — Blue Team Junior Analyst earned 11 December 2026. The six intro courses stay on the museum shelf.  
