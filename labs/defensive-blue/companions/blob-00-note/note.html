@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lab note</title>
+<style>
+  :root {
+    --bg: #07080d;
+    --card: #10131b;
+    --line: rgba(255, 255, 255, 0.08);
+    --cyan: #7ee7ff;
+    --magenta: #e7a0ff;
+    --text: #f4f7fb;
+    --muted: #93a0b5;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(900px 420px at 15% -10%, rgba(0, 212, 255, 0.18), transparent 60%),
+      radial-gradient(700px 380px at 100% 0%, rgba(224, 64, 251, 0.16), transparent 55%),
+      var(--bg);
+  }
+  main {
+    width: min(980px, calc(100% - 48px));
+    margin: 0 auto;
+  }
+  .eyebrow {
+    margin: 0 0 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: var(--cyan);
+  }
+  h1 {
+    margin: 0;
+    font-size: 64px;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+  }
+  .lead {
+    margin: 14px 0 28px;
+    color: var(--muted);
+    font-size: 18px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  article {
+    background: rgba(16, 19, 27, 0.9);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 18px 18px 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  }
+  article span {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--magenta);
+  }
+  pre {
+    margin: 0;
+    white-space: pre-wrap;
+    word-break: break-all;
+    font-family: "Cascadia Mono", "SFMono-Regular", ui-monospace, monospace;
+    font-size: 20px;
+    line-height: 1.45;
+    color: #e8fbff;
+  }
+  article.single pre {
+    white-space: nowrap;
+    word-break: normal;
+    font-size: 17px;
+  }
+  .foot {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 14px;
+    letter-spacing: 0.04em;
+  }
+  @media (max-width: 800px) {
+    h1 { font-size: 46px; }
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Lab evidence · 00</p>
+  <h1>Lab note</h1>
+  <p class="lead">One attachment. Two ways of writing it down.</p>
+  <div class="grid">
+    <article class="single">
+      <span>One line</span>
+      <pre>VGhpcyBpcyBub3QgYSBwYXNzd29yZC4gVGhpcyBpcyBhIG5vdGUu</pre>
+    </article>
+    <article>
+      <span>Same bytes, wrapped</span>
+      <pre>VGhpcyBpcyBub3QgYSBwYXNz
+d29yZC4gVGhpcyBpcyBhIG5v
+dGUu</pre>
+    </article>
+  </div>
+  <p class="foot">hidden.b64 · hidden-wrapped.b64 · note.sha256</p>
+</main>
+</body>
+</html>

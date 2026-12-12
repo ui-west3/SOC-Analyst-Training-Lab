@@ -26,6 +26,8 @@ Hydra 00 already shows live logs + lockout. That stay on the Red/Purple Hydra pl
 
 Splunk study sheet (repo only, no video): [splunk-00-http-login](./companions/splunk-00-http-login/). The home SIEM lab is still **Wazuh**, when that folder is built.
 
+Base64 note, silent video: [blob-00-note](./companions/blob-00-note/). One page, the same bytes wrapped, then a checksum.
+
 ## 📎 Repo companions (no Blue video)
 
 Ticket-style write-ups that reuse an existing Red lab. They stay in git so a recruiter can see triage, not a second YouTube remake.
